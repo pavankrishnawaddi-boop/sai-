@@ -1,0 +1,1 @@
+export default { content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'], theme: { extend: { colors: { temple: '#f8edda', gold: '#d8b56d', wood: '#24140f' } } }, plugins: [] }
